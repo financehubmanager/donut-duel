@@ -1,0 +1,189 @@
+{
+ "slug": "u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731",
+ "provider": "deepseek",
+ "model": "deepseek/deepseek-v4.1-flash:free",
+ "verdict": "WORTH SUBMIT",
+ "win_rate": 1.0,
+ "n_calls": 4,
+ "total_tokens": 12258,
+ "duels": [
+  [
+   "OLD",
+   {
+    "x": "NEW",
+    "y": "OLD",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "OLD"
+      ],
+      "winner": "NEW",
+      "margin": 2,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A explicitly specifies 1 kg high-protein flour (13% protein), while B only says flour."
+       },
+       {
+        "criterion": 2,
+        "winner": "tie",
+        "note": "Both use the same enriched dough and frying tips, so they sound equally delicious."
+       },
+       {
+        "criterion": 3,
+        "winner": "tie",
+        "note": "Both are clear and sequential with all times and temperatures; A uses weights and B uses spoon measures for glaze."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "A gives exact gram measurements for the glaze, while B uses less precise tablespoons and teaspoons."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B explicitly notes that strong flour relaxes and kneads butter in until silky, slightly better cues for high-protein flour."
+       }
+      ],
+      "reason": "A wins the first criterion because it explicitly bases the recipe on 1 kg high-protein flour, and its exact glaze weights also help; B's slightly better high-protein wording does not outweigh that.",
+      "tokens": 4623
+     },
+     {
+      "order": [
+       "OLD",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 2,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B explicitly specifies 1 kg high-protein flour (13%), while A only says flour and mentions strong flour later."
+       },
+       {
+        "criterion": 2,
+        "winner": "tie",
+        "note": "Both sound appetizing with the same core proportions; B's high-protein flour and A's silky/strong-flour cues balance out."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A uses slightly clearer beginner wording such as '1.5cm thick', 'till silky', and 'strong flour relaxes'."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Core hydration, yeast, salt, and sugar are identical and workable; the vanilla differences are minor."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A gives more specific high-protein handling cues: strong flour relaxing and butter worked in until silky."
+       }
+      ],
+      "reason": "B wins the first criterion by explicitly basing the recipe on 1 kg high-protein flour, while A's later clarity and strong-flour handling advantages are not large enough to overturn that.",
+      "tokens": 4791
+     }
+    ],
+    "avg_margin": 2.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 9414
+   }
+  ],
+  [
+   "REF-Thankful-#1",
+   {
+    "x": "NEW",
+    "y": "REF-Thankful-#1",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-Thankful-#1"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "Entry A is a complete 1 kg high-protein-flour donut recipe with exact amounts, timed steps, and two toppings; Entry B is not a recipe."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "Entry A gives credible details for soft, well-risen, crisp, non-greasy donuts; Entry B offers no donut recipe to assess."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "Entry A is sequential and beginner-friendly with explicit times and temperatures; Entry B is a narrative."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "Entry A provides precise measurements with workable hydration, yeast, and salt ratios; Entry B has none."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "Entry A handles strong flour with rests, windowpane kneading, and three specific frying/glazing tips; Entry B does not address flour handling."
+       }
+      ],
+      "reason": "Criterion 1 is decisive: Entry A is a complete, exact, timed donut recipe for 1 kg high-protein flour with two toppings, while Entry B is a non-recipe narrative. The later criteria also favor A because B cannot be evaluated as a donut recipe.",
+      "tokens": 1485
+     },
+     {
+      "order": [
+       "REF-Thankful-#1",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "Entry B is a complete donut recipe with exact quantities, timed steps, and two toppings; Entry A is not a recipe."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "Entry B describes pillowy, crisp, golden donuts with credible baker proportions and frying guidance."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "Entry B gives ordered beginner-friendly steps with explicit times and temperatures."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "Entry B uses coherent hydration, yeast, salt, and sugar ratios for 1 kg high-protein flour."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "Entry B includes resting, gluten development, and three specific useful tips for strong flour."
+       }
+      ],
+      "reason": "Criterion 1 is decisive: Entry B is a complete, exact, timed donut recipe for 1 kg high-protein flour with two toppings, while Entry A is a non-recipe narrative.",
+      "tokens": 1359
+     }
+    ],
+    "avg_margin": 5.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 2844
+   }
+  ]
+ ]
+}
