@@ -131,3 +131,38 @@ deterministik byte-identik dalam 2 run independen, dan semua angka
 resep terverifikasi konsisten secara independen. Langkah berikut:
 sim-judge (baru vs referensi) sebagai gerbang pra-submit, lalu
 push → bundle → submit.
+
+
+---
+
+# TEST REPORT — v2 (revisi pasca-R2, 1 Des 2026 ~13:20 WIB)
+
+- **Yang diuji:** resep v2 dari REVISION_REPORT.md ("Golden Cloud
+  Donuts", 988 karakter) — dijalankan dari salinan uji di
+  /tmp/donut-v2-test/main.py (main.py repo masih v1 sampai sim-judge
+  memutuskan).
+- **Hasil: LAYAK SUBMIT — 0 KRITIS / 0 SEDANG / 0 KECIL.**
+
+## Verifikasi
+
+- `python3 main.py` 2×: output byte-identik, sha256
+  `f451399729fd6de3be4b257bed2dee3b02c8a2921945db69e6ba6916e9931cf4`
+  (berbeda dari v1 `3855fa78…` — sesuai, isi berubah).
+- Gate: 988 karakter UTF-8, ASCII, bukan hanya whitespace → LOLOS
+  1–1000 (margin 12, sama seperti v1).
+- Elemen wajib ada: 7 bahan bergramasi (1000g/450g/100g/80g/15g/11g/
+  1 tsp), knead/rise/fry, 2 glaze (Vanilla, Chocolate), 3 tips,
+  "high-protein" + "13% protein", glaze gram ("45g milk", "2g vanilla").
+- 12 penanda waktu/suhu ditemukan (35C, 28C, 175–180C, semua durasi).
+- Angka dihitung ulang dari output: total adonan 1761 g (24 × 73,4 g),
+  hidrasi 55%, ragi 1,1%, garam 1,5%, gula 10%, butter 8% — semua
+  cocok dengan angka v1 yang terverifikasi independen. Konversi glaze:
+  3 sdm susu ≈ 45 g, 1/2 sdt vanila ≈ 2 g — jujur.
+- Deterministik: stdlib saja, tanpa network/clock/random/env.
+
+## Catatan
+
+- Tidak ada cacat. Satu-satunya perubahan angka vs v1 adalah satuan
+  glaze (tbsp/tsp → gram); total dan proporsi adonan tidak berubah.
+- "13% protein" adalah kadar standar tepung roti (12–14%) — bukan
+  klaim gizi hasil akhir.
